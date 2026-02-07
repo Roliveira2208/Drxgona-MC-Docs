@@ -78,4 +78,4 @@ El staff está aquí para ayudarte y mantener el orden. Si necesitas ayuda o qui
 
 ---
 
-**El respeto y la diversión van de la mano. ¡Disfruta Drxgatha!** 🎮
+**El respeto y la diversión van de la mano. ¡Disfruta Drxgona MC!** 🎮

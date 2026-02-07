@@ -1,10 +1,10 @@
-# 🎮 Bienvenido a Drxgatha
+# 🎮 Bienvenido a Drxgona MC
 
-¡Bienvenido a la wiki oficial del servidor de Minecraft **Drxgatha**! Aquí encontrarás toda la información necesaria para comenzar tu aventura y aprovechar al máximo todas las características del servidor.
+¡Bienvenido a la wiki oficial del servidor de Minecraft **Drxgona MC**! Aquí encontrarás toda la información necesaria para comenzar tu aventura y aprovechar al máximo todas las características del servidor.
 
-## 🌟 ¿Qué es Drxgatha?
+## 🌟 ¿Qué es Drxgona MC?
 
-Drxgatha es un servidor de Minecraft survival mejorado con múltiples plugins que enriquecen la experiencia de juego, agregando sistemas de habilidades, jefes personalizados, teletransporte, matrimonios y mucho más.
+Drxgona MC es un servidor de Minecraft survival mejorado con múltiples plugins que enriquecen la experiencia de juego, agregando sistemas de habilidades, jefes personalizados, teletransporte, matrimonios y mucho más.
 
 ## 🚀 Inicio Rápido
 
@@ -46,4 +46,4 @@ Si no encuentras lo que buscas en esta wiki, puedes:
 
 ---
 
-**¡Disfruta tu estadía en Drxgatha!** 🎮✨
+**¡Disfruta tu estadía en Drxgona MC!** 🎮✨

@@ -389,4 +389,4 @@ R: No automáticamente, pero pierdes acceso al hogar/banco compartido.
 
 ---
 
-**¡Encuentra tu media naranja en Drxgatha!** 💑✨
+**¡Encuentra tu media naranja en Drxgona MC!** 💑✨

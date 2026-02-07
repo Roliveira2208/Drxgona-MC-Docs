@@ -1,6 +1,6 @@
 # ⌨️ Comandos del Servidor
 
-Esta es una lista completa de comandos disponibles en Drxgatha, organizados por categoría.
+Esta es una lista completa de comandos disponibles en Drxgona MC, organizados por categoría.
 
 ## 🏠 Comandos Básicos
 
@@ -168,14 +168,6 @@ BlockLocker funciona principalmente con carteles, pero tiene algunos comandos:
 ```
 /me <acción> - Acción en tercera persona
 /shout <mensaje> - Gritar (rango amplio)
-```
-
-## 🛡️ Protección y Regiones
-
-### WorldGuard (si está disponible)
-```
-/rg info <región> - Información de región
-/rg list - Listar regiones
 ```
 
 **Nota:** La creación/modificación de regiones es solo para staff.

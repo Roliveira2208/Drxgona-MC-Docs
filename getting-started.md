@@ -1,6 +1,6 @@
 # 🎯 Guía de Inicio
 
-¡Bienvenido a Drxgatha! Esta guía te ayudará a comenzar tu aventura en el servidor.
+¡Bienvenido a Drxgona MC! Esta guía te ayudará a comenzar tu aventura en el servidor.
 
 ## 🌍 Primeros Pasos
 
@@ -140,7 +140,7 @@ Para la lista completa, visita [Comandos](commands.md).
 
 ## 🎮 ¡A Jugar!
 
-Ahora que conoces lo básico, ¡es hora de comenzar tu aventura en Drxgatha!
+Ahora que conoces lo básico, ¡es hora de comenzar tu aventura en Drxgona MC!
 
 **Recuerda**: Esta es solo una guía básica. Explora los [Plugins](plugins/README.md) para descubrir todas las características del servidor.
 

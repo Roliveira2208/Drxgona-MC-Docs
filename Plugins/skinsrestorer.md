@@ -312,9 +312,6 @@ R: Generalmente no, pero puede haber un pequeño cooldown.
 **P: ¿La skin afecta mi hitbox o gameplay?**
 R: No, es solo cosmético.
 
-**P: ¿Puedo usar skins HD?**
-R: Depende del servidor, usualmente las skins son 64x64.
-
 **P: ¿Se pierde mi skin si cambio de servidor?**
 R: No, se guarda en este servidor específicamente.
 
@@ -344,4 +341,4 @@ Busca en YouTube: "How to make Minecraft skin"
 
 ---
 
-**¡Expresa tu estilo en Drxgatha!** 🎨✨
+**¡Expresa tu estilo en Drxgona MC!** 🎨✨

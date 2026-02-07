@@ -157,16 +157,13 @@ El servidor puede tener configurado:
 ## ❓ Preguntas Frecuentes
 
 **P: ¿Cuánto tiempo tengo para recuperar mis cosas?**
-R: Depende de la configuración del servidor, generalmente 10-30 minutos.
+R: Dispones de 24 minutos.
 
 **P: ¿Otros jugadores pueden robar mi tumba?**
 R: Solo después de que expire el tiempo de protección.
 
 **P: ¿Qué pasa si muero en lava?**
 R: La tumba aparece y es resistente al fuego, tus objetos están seguros.
-
-**P: ¿Puedo teletransportarme a mi tumba?**
-R: Depende de los permisos del servidor. Usa `/graves teleport` para intentarlo.
 
 **P: ¿Se guarda mi experiencia?**
 R: Sí, la XP se almacena en la tumba y se recupera al abrirla.
@@ -194,13 +191,6 @@ R: Puede haber expirado, sido saqueada, o removida por lag. Contacta al staff si
 - Verifica que todos los items estaban en el inventario
 - Revisa si hay límites de almacenamiento
 
-## 🎮 Integración con Otros Plugins
-
-AxGraves funciona bien con:
-- **WorldGuard**: Respeta protecciones de regiones
-- **Towny**: Compatible con sistemas de ciudades
-- **McMMO/AuraSkills**: Guarda niveles si está configurado
-
 ---
 
-**Muere con tranquilidad sabiendo que tus objetos están seguros en Drxgatha.** ⚰️🛡️
+**Muere con tranquilidad sabiendo que tus objetos están seguros en Drxgona MC.** ⚰️🛡️

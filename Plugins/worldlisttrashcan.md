@@ -363,4 +363,4 @@ R: Sí, si están nombradas y domadas.
 
 ---
 
-**¡Ayuda a mantener Drxgatha limpio y eficiente!** 🗑️⚡
+**¡Ayuda a mantener Drxgona MC limpio y eficiente!** 🗑️⚡

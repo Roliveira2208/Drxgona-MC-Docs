@@ -1,7 +1,7 @@
 {
-  "title": "Wiki Drxgatha",
-  "description": "Documentación oficial del servidor de Minecraft Drxgatha - Guías completas de plugins, comandos y gameplay",
-  "author": "Equipo Drxgatha",
+  "title": "Wiki Drxgona MC",
+  "description": "Documentación oficial del servidor de Minecraft Drxgona MC - Guías completas de plugins, comandos y gameplay",
+  "author": "Equipo Drxgona MC",
   "language": "es",
   "root": ".",
   "structure": {
@@ -32,10 +32,10 @@
       }
     },
     "github": {
-      "url": "https://github.com/tu-usuario/drxgatha-wiki"
+      "url": "https://github.com/tu-usuario/Drxgona MC-wiki"
     },
     "edit-link": {
-      "base": "https://github.com/tu-usuario/drxgatha-wiki/edit/main",
+      "base": "https://github.com/tu-usuario/Drxgona MC-wiki/edit/main",
       "label": "Editar esta página"
     },
     "page-toc-button": {
@@ -47,8 +47,8 @@
     }
   },
   "variables": {
-    "serverName": "Drxgatha",
-    "serverIP": "play.drxgatha.com",
+    "serverName": "Drxgona MC",
+    "serverIP": "play.Drxgona MC.com",
     "discordURL": "https://discord.gg/tu-servidor"
   },
   "pdf": {

@@ -1,6 +1,6 @@
 # ❓ Preguntas Frecuentes (FAQ)
 
-Aquí encontrarás respuestas a las preguntas más comunes sobre Drxgatha.
+Aquí encontrarás respuestas a las preguntas más comunes sobre Drxgona MC.
 
 ## 🎮 General del Servidor
 
@@ -8,13 +8,13 @@ Aquí encontrarás respuestas a las preguntas más comunes sobre Drxgatha.
 La IP del servidor es la que usaste para conectarte. Si la olvidaste, consulta en Discord o con el staff.
 
 ### ¿Qué versión de Minecraft necesito?
-El servidor funciona con Minecraft Java Edition. Pregunta al staff por la versión exacta compatible.
+El servidor funciona con Minecraft Java 1.21.11 o Bedrock. Pregunta al staff por la versión exacta compatible.
 
 ### ¿Puedo jugar con cuenta no premium?
-Depende de la configuración del servidor. Consulta con el staff o intenta conectarte.
+Si. Consulta con el staff si no puedes ingresar.
 
 ### ¿El servidor tiene lag?
-Drxgatha usa WorldListTrashCan y otras optimizaciones para minimizar el lag. Si experimentas lag, reporta al staff.
+Drxgona MC usa WorldListTrashCan y otras optimizaciones para minimizar el lag. Si experimentas lag, reporta al staff.
 
 ### ¿Cuántas personas pueden jugar al mismo tiempo?
 El límite de jugadores varía. Usa `/list` en el servidor para ver cuántos están online.
@@ -39,13 +39,10 @@ No, el servidor es survival. Los comandos de creativo son solo para staff.
 
 ### ¿Cómo subo mis habilidades rápido?
 - Enfócate en actividades específicas
-- Minería: Mina en y=11-15
+- Minería: Mina en una cueva
 - Agricultura: Cultiva trigo/patatas
 - Combate: Farms de mobs
 - Consulta la [guía de AuraSkills](plugins/auraskills.md)
-
-### ¿Hay un nivel máximo?
-Generalmente el nivel 100, pero depende de la configuración del servidor.
 
 ### ¿Puedo resetear mis habilidades?
 Contacta a un administrador si necesitas un reset de habilidades.
@@ -118,7 +115,7 @@ Usa `/tpa <nombre_jugador>` y espera que acepte. Ver [guía de SimpleTpa](plugin
 - Simplemente no quiere en ese momento
 
 ### ¿Hay límite de hogares?
-Depende de la configuración del servidor. Usa `/sethome` para establecer hogares.
+Dispones de 2 home. Usa `/sethome` para establecer hogares.
 
 ## 🎨 Personalización
 
@@ -176,7 +173,7 @@ Puede haber shops oficiales en spawn o creados por jugadores.
 Sleep Most solo requiere que un porcentaje de jugadores duerman. Anima a otros a acostarse.
 
 ### ¿Qué porcentaje necesita dormir?
-Depende de la configuración, generalmente 50%. Usa `/sleep status` para verificar.
+Se necesita el 50%. Usa `/sleep status` para verificar.
 
 ## 🚫 Problemas Técnicos
 
@@ -268,7 +265,7 @@ Esta wiki es tu guía principal. Lee las secciones relevantes para lo que quiera
 ## 🏆 Progresión
 
 ### ¿Cuál es el objetivo del servidor?
-Drxgatha es survival mejorado. Los objetivos los pones tú:
+Drxgona MC es survival mejorado. Los objetivos los pones tú:
 - Dominar todas las habilidades
 - Conseguir el mejor equipo élite
 - Construir la base más impresionante
@@ -302,12 +299,8 @@ No, tu progreso (builds, items, habilidades) se guarda.
 
 ### ¿Cómo contacto al staff?
 - En el juego: Pregunta en el chat
-- Discord: Mensaje directo o tickets
+- Discord: Mensaje directo
 - Emergencias: Contacta a un admin directamente
-
-### ¿Puedo aplicar para staff?
-Depende del servidor. Pregunta a los administradores sobre el proceso de aplicación.
-
 ---
 
 **¿No encontraste tu pregunta?** Pregunta en el chat del servidor o contacta al staff. ¡Estamos aquí para ayudar! 🎮✨

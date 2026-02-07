@@ -162,7 +162,7 @@ No puedes usar TPA cuando:
 - Estás en combate (puede estar configurado)
 - El otro jugador tiene TPA desactivado
 - Estás en cooldown
-- En ciertas áreas protegidas (WorldGuard)
+- En ciertas áreas protegidas
 
 ### Cancelación Automática
 
@@ -171,43 +171,6 @@ El TP se cancela si:
 - Cambias de mundo
 - Recibes daño
 - El otro jugador se desconecta
-
-## 🎮 Casos de Uso
-
-### Reunirse con Amigos
-
-```
-Tú: "¿Dónde estás?"
-Amigo: "En mi nueva base"
-Tú: /tpa Amigo
-Amigo: /tpaccept
-```
-
-### Mostrar tu Construcción
-
-```
-Tú: "Ven a ver mi nueva casa!"
-Tú: /tpahere Amigo
-Amigo: /tpaccept
-```
-
-### Ayuda de Emergencia
-
-```
-Amigo: "¡Ayuda! Estoy rodeado de zombies"
-Tú: /tpa Amigo
-[Te preparas para combate]
-Amigo: /tpaccept
-```
-
-### Comercio Seguro
-
-```
-Vendedor: "Ven a mi tienda"
-Vendedor: /tpahere Comprador
-Comprador: /tpaccept
-[Comercio en zona protegida]
-```
 
 ## ⚙️ Configuración Personal
 
@@ -265,30 +228,13 @@ Algunos servidores tienen aliases:
 - `/tpaccept` = `/tpyes` = `/tpok`
 - `/tpdeny` = `/tpno`
 
-## 💼 Integración con Otros Plugins
-
-SimpleTpa respeta:
-- **WorldGuard** - Regiones protegidas
-- **Towny** - Territorios de ciudades  
-- **Factions** - Tierras de facciones
-- **Essentials** - Si está instalado junto
-
 ## ❓ Preguntas Frecuentes
 
 **P: ¿Hay un límite de distancia?**
 R: No, puedes teletransportarte a cualquier distancia en el mismo mundo.
 
-**P: ¿Funciona entre mundos diferentes?**
-R: Depende de la configuración del servidor (Survival, Nether, End).
-
 **P: ¿Cuánto tiempo tengo que esperar entre TPs?**
-R: Generalmente 30-60 segundos de cooldown.
-
-**P: ¿Puedo teletransportarme a alguien en el Nether?**
-R: Depende de la configuración, usualmente sí.
-
-**P: ¿Se consumen items o dinero?**
-R: Depende del servidor, SimpleTpa puede configurarse para cobrar.
+R: 10 segundos de cooldown.
 
 **P: ¿Qué pasa si muero durante el delay?**
 R: El TP se cancela y tendrás que enviarlo nuevamente.
@@ -313,4 +259,4 @@ R: No directamente con SimpleTpa, usa /tpatoggle o reporta acoso al staff.
 
 ---
 
-**¡Viaja rápido y seguro por Drxgatha!** 🚀✨
+**¡Viaja rápido y seguro por Drxgona MC!** 🚀✨

@@ -76,9 +76,9 @@ Puedes crear un archivo `book.json` para configuraciones adicionales:
 
 ```json
 {
-  "title": "Wiki Drxgatha",
-  "description": "Documentación oficial del servidor de Minecraft Drxgatha",
-  "author": "Equipo Drxgatha",
+  "title": "Wiki Drxgona MC",
+  "description": "Documentación oficial del servidor de Minecraft Drxgona MC",
+  "author": "Equipo Drxgona MC",
   "language": "es",
   "plugins": [
     "theme-default",
@@ -106,13 +106,13 @@ Puedes crear un archivo `book.json` para configuraciones adicionales:
 
 #### Dominio Personalizado
 - En la versión de pago, puedes usar tu propio dominio
-- Ej: wiki.drxgatha.com
+- Ej: wiki.Drxgona MC.com
 
 ### 7. Publicación
 
 1. Una vez todo esté listo, click en "Publish"
 2. Tu wiki estará disponible en una URL como:
-   `https://tu-organizacion.gitbook.io/drxgatha/`
+   `https://tu-organizacion.gitbook.io/Drxgona MC/`
 
 ### 8. Actualizaciones
 

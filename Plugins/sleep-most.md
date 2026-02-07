@@ -13,26 +13,10 @@ En Minecraft vanilla, **TODOS** los jugadores deben estar en una cama para que p
 
 ### Sistema de Porcentaje
 
-El servidor está configurado con un porcentaje (por ejemplo, 50%):
+El servidor está configurado con un porcentaje de 50%:
 - Si hay **10 jugadores** online
-- Solo **5 necesitan dormir** (50%)
+- Solo **5 necesitan dormir** 
 - Cuando 5 duermen, pasa la noche para todos
-
-### Votación Visual
-
-Cuando alguien se acuesta:
-```
-💤 Steve se fue a dormir (1/5)
-💤 Alex se fue a dormir (2/5)
-💤 Notch se fue a dormir (3/5)
-...
-⏰ ¡Pasando la noche! (5/5)
-```
-
-Todos los jugadores ven:
-- Cuántos están durmiendo
-- Cuántos faltan
-- Progreso en tiempo real
 
 ## 💤 Mecánicas de Sueño
 
@@ -50,175 +34,11 @@ Si no duermen suficientes jugadores:
 - Phantoms pueden spawnear
 - Mobs hostiles siguen presentes
 
-## 🎨 Características Visuales
-
-### Mensajes en Chat
-
-**Cuando alguien duerme:**
-```
-💤 [Player] se fue a dormir (3/8)
-```
-
-**Cuando alguien se levanta:**
-```
-😴 [Player] dejó de dormir (2/8)
-```
-
-**Cuando pasa la noche:**
-```
-⏰ ¡Buenos días! La noche ha pasado.
-```
-
-### Animaciones
-
-Dependiendo de la configuración:
-- **Cielo oscureciéndose rápidamente**
-- **Transición suave** a día
-- **Efectos de partículas** (opcional)
-- **Sonidos personalizados** (opcional)
-
-## 💡 Consejos y Estrategias
-
-### Para Dormir Eficientemente
-
-1. **Comunícate en chat**
-   ```
-   "¿Alguien va a dormir?"
-   "Voy a mi cama"
-   "Duerman pls, faltan 2"
-   ```
-
-2. **Ten camas estratégicas**
-   - Cama en tu base principal
-   - Cama en tu mina
-   - Cama en puntos de expedición
-
-3. **Coordina con el equipo**
-   - Si estás en grupo, uno puede quedarse vigilando
-   - Los demás duermen
-   - Turnos rotativos
-
-### Para Quienes No Quieren Dormir
-
-Si prefieres seguir jugando:
-- ✅ Está permitido, solo necesita el porcentaje
-- ✅ Puedes seguir minando, crafteando
-- ✅ La noche pasará si otros duermen
-- ⚠️ Ten cuidado con mobs si estás afuera
-
-### Situaciones Especiales
-
-**Farming nocturno:**
-- Si necesitas farming de mobs nocturnos
-- Comunica en chat que no duerman
-- Los demás entenderán
-
-**Construcción nocturna:**
-- Puedes construir de noche sin problema
-- Si otros duermen, no te afecta mucho
-- Solo se acelera el tiempo
-
-**Exploración:**
-- Ten cuidado si estás lejos
-- Lleva cama contigo si es posible
-- O espera que otros duerman
-
-## 🔔 Comandos
-
-### Comandos de Jugador
-
-```
-/sleep - Ver información de sueño
-/sleep status - Ver cuántos están durmiendo
-/sleep skip - Votar para saltear (si está habilitado)
-```
-
-### Información
-
-El plugin muestra automáticamente:
-- Contador de jugadores durmiendo
-- Progreso hacia el porcentaje necesario
-- Tiempo restante (si aplica)
-
-## ⚙️ Configuración del Servidor
-
-El servidor puede tener configurado:
-
-**Porcentaje requerido:**
-- 25% - Solo una cuarta parte necesita dormir
-- 50% - Mitad del servidor (común)
-- 75% - Mayoría debe dormir
-- 100% - Todos deben dormir (como vanilla)
-
-**Otras opciones:**
-- ⏰ Tiempo de animación de noche
-- 💬 Mensajes personalizados
-- 🎨 Efectos visuales
-- 🔊 Sonidos de sueño
-
-## 🌟 Beneficios del Sistema
-
-### Para Jugadores Casuales
-
-- ✅ No necesitas coordinar con todos
-- ✅ Puedes dormir incluso si hay gente AFK
-- ✅ Más flexible y práctico
-
-### Para Servidores Grandes
-
-- ✅ No necesitas que 20+ jugadores duerman
-- ✅ Más fácil pasar la noche
-- ✅ Menos molestias por gente ocupada
-
-### Para Equipos
-
-- ✅ Algunos vigilan, otros descansan
-- ✅ Turnos de guardia posibles
-- ✅ Mayor cooperación
-
-## 🎮 Estrategias de Grupo
-
-### Equipo de 4 Jugadores (50%)
-
-**Opción 1: Turnos**
-- 2 duermen, 2 vigilan
-- Rotan cada noche
-
-**Opción 2: Roles**
-- Mineros: Duermen (están bajo tierra igual)
-- Hunters: No duermen (quieren mobs)
-
-### Servidor Completo
-
-**Sistema de votación:**
-```
-Jugador 1: "¿Dormimos?"
-Jugador 2: "Sí"
-Jugador 3: "Ok"
-Jugador 4: "Dale"
-[4 de 8 duermen = pasa la noche]
-```
-
-## 📊 Estadísticas y Contadores
-
-### Información Mostrada
-
-Durante la votación de sueño:
-```
-━━━━━━━━━━━━━━━━━━━
-🌙 Votación de Sueño
-━━━━━━━━━━━━━━━━━━━
-💤 Durmiendo: 6/10
-📊 Requerido: 5/10 (50%)
-✅ ¡La noche pasará pronto!
-━━━━━━━━━━━━━━━━━━━
-```
-
 ## 🚫 Casos Especiales
 
 ### Jugadores AFK
 
-- Los AFK no cuentan para el porcentaje (configuración común)
+- Los AFK no cuentan para el porcentaje
 - Solo jugadores activos cuentan
 - Evita que el AFK bloquee el sueño
 
@@ -227,7 +47,6 @@ Durante la votación de sueño:
 El plugin puede estar configurado para:
 - ✅ Funcionar solo en el Overworld
 - ❌ No funcionar en Nether/End
-- 🌍 Cada mundo con su propio porcentaje
 
 ### Phantoms
 
@@ -236,20 +55,10 @@ El plugin puede estar configurado para:
 - Phantoms solo aparecen tras 3+ días sin dormir
 - Más fácil evitarlos que en vanilla
 
-## 💬 Frases Comunes del Plugin
-
-```
-"💤 Solo faltan 2 jugadores para pasar la noche"
-"⏰ ¡Buenos días Drxgatha!"
-"🌙 Steve quiere dormir"
-"😴 La votación de sueño ha terminado"
-"⭐ Noche saltada exitosamente"
-```
-
 ## ❓ Preguntas Frecuentes
 
-**P: ¿Qué porcentaje usa Drxgatha?**
-R: Consulta con el staff, usualmente es 50%.
+**P: ¿Qué porcentaje usa Drxgona MC?**
+R: 50% de los jugadores.
 
 **P: ¿Cuenta la gente AFK?**
 R: Generalmente no, solo jugadores activos.
@@ -259,12 +68,6 @@ R: No, las camas explotan en el Nether (mecánica vanilla).
 
 **P: ¿Se resetea mi spawn al dormir?**
 R: Sí, como en vanilla, tu spawn se actualiza.
-
-**P: ¿Funciona con comandos de sleep?**
-R: Depende del servidor, puede haber comandos adicionales.
-
-**P: ¿Se pueden desactivar los mensajes?**
-R: Individualmente no, pero el servidor puede configurarlo.
 
 **P: ¿Qué pasa si me levanto de la cama?**
 R: El contador disminuye, puede que ya no alcance el porcentaje.
@@ -320,4 +123,4 @@ R: El contador disminuye, puede que ya no alcance el porcentaje.
 
 ---
 
-**¡Dulces sueños en Drxgatha!** 🌙✨
+**¡Dulces sueños en Drxgona MC!** 🌙✨

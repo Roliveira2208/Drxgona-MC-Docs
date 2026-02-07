@@ -94,11 +94,24 @@ Los stats son bonificaciones permanentes que obtienes al subir habilidades:
 
 ## 💫 Comandos Principales
 
+Abrir el menú principal de habilidades: 
 ```
-/skills - Abre el menú principal de habilidades
-/skills top [habilidad] - Ver ranking de jugadores
-/skills rank [habilidad] - Tu posición en el ranking
-/stats - Ver tus estadísticas
+/skills
+```
+
+Ver ranking de jugadores
+```
+/skills top [habilidad]
+```
+
+Tu posición en el ranking
+```
+/skills rank [habilidad]
+```
+
+Ver tus estadísticas
+```
+/stats
 ```
 
 ## 🎮 Menú de Habilidades
@@ -178,9 +191,6 @@ Para activar habilidades de maná, generalmente necesitas hacer **shift + click 
 **P: ¿Puedo perder niveles de habilidad?**
 R: No, tus niveles son permanentes.
 
-**P: ¿Hay un nivel máximo?**
-R: Generalmente el nivel 100 es el máximo, pero depende de la configuración del servidor.
-
 **P: ¿Funcionan las habilidades en todos los mundos?**
 R: Sí, tu progreso se mantiene en todos los mundos.
 
@@ -195,4 +205,4 @@ R: Contacta a un administrador si necesitas un reset.
 
 ---
 
-**¡Sube tus habilidades y conviértete en un maestro de Drxgatha!** ⚔️✨
+**¡Sube tus habilidades y conviértete en un maestro de Drxgona MC!** ⚔️✨

@@ -227,17 +227,11 @@ R: Generalmente no hay límite, pero varía según la configuración del servido
 **P: ¿Qué pasa si rompo un cofre protegido?**
 R: Si eres el dueño, se rompe normalmente. Si no, no puedes romperlo.
 
-**P: ¿Puedo proteger bloques en territorios ajenos?**
-R: Depende de las protecciones de WorldGuard/Towny del área.
-
 **P: Mi cartel dice [Private] pero no funciona**
 R: Asegúrate de que el cartel esté correctamente colocado en el bloque. Contacta a un admin si persiste.
 
 **P: ¿Cómo sé si un bloque está protegido?**
 R: Intenta abrirlo. Si está protegido, verás un mensaje.
-
-**P: ¿Los explosiones pueden romper bloques protegidos?**
-R: Generalmente están protegidos contra explosiones, pero depende de la configuración.
 
 **P: ¿Puedo transferir la propiedad de un bloque?**
 R: No directamente. Debes romper la protección y que el otro jugador cree una nueva.
@@ -282,4 +276,4 @@ R: No directamente. Debes romper la protección y que el otro jugador cree una n
 
 ---
 
-**¡Protege tus pertenencias y construye con confianza en Drxgatha!** 🔒✨
+**¡Protege tus pertenencias y construye con confianza en Drxgona MC!** 🔒✨

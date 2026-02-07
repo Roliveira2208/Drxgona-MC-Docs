@@ -1,6 +1,6 @@
 # 🔌 Plugins del Servidor
 
-Drxgatha cuenta con una selección cuidadosa de plugins que mejoran la experiencia de juego sin alejarse de la esencia vanilla de Minecraft.
+Drxgona MC cuenta con una selección cuidadosa de plugins que mejoran la experiencia de juego sin alejarse de la esencia vanilla de Minecraft.
 
 ## 📚 Lista de Plugins
 
