@@ -1,0 +1,65 @@
+{
+  "title": "Wiki Drxgatha",
+  "description": "Documentación oficial del servidor de Minecraft Drxgatha - Guías completas de plugins, comandos y gameplay",
+  "author": "Equipo Drxgatha",
+  "language": "es",
+  "root": ".",
+  "structure": {
+    "readme": "README.md",
+    "summary": "SUMMARY.md"
+  },
+  "plugins": [
+    "theme-default",
+    "search",
+    "anchors",
+    "expandable-chapters",
+    "back-to-top-button",
+    "copy-code-button",
+    "splitter",
+    "page-toc-button",
+    "-lunr",
+    "search-plus",
+    "github",
+    "edit-link",
+    "prism",
+    "-highlight"
+  ],
+  "pluginsConfig": {
+    "theme-default": {
+      "showLevel": true,
+      "styles": {
+        "website": "styles/website.css"
+      }
+    },
+    "github": {
+      "url": "https://github.com/tu-usuario/drxgatha-wiki"
+    },
+    "edit-link": {
+      "base": "https://github.com/tu-usuario/drxgatha-wiki/edit/main",
+      "label": "Editar esta página"
+    },
+    "page-toc-button": {
+      "maxTocDepth": 3,
+      "minTocSize": 2
+    },
+    "search-plus": {
+      "maxIndexSize": 5000000
+    }
+  },
+  "variables": {
+    "serverName": "Drxgatha",
+    "serverIP": "play.drxgatha.com",
+    "discordURL": "https://discord.gg/tu-servidor"
+  },
+  "pdf": {
+    "pageNumbers": true,
+    "fontSize": 12,
+    "paperSize": "a4",
+    "margin": {
+      "right": 62,
+      "left": 62,
+      "top": 56,
+      "bottom": 56
+    }
+  }
+}

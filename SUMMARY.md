@@ -1,0 +1,17 @@
+# Summary
+
+* [Inicio](README.md)
+* [Reglas](rules.md)
+* [Guía de inicio](getting-started.md)
+* [Plugins](plugins/README.md)
+  * [AuraSkills](plugins/auraskills.md)
+  * [AxGraves](plugins/axgraves.md)
+  * [BlockLocker](plugins/blocklocker.md)
+  * [EliteMobs](plugins/elitemobs.md)
+  * [SimpleTpa](plugins/simpletpa.md)
+  * [SkinsRestorer](plugins/skinsrestorer.md)
+  * [Sleep Most](plugins/sleep-most.md)
+  * [Marriage Master](plugins/marriage-master.md)
+  * [WorldListTrashCan](plugins/worldlisttrashcan.md)
+* [Comandos](commands.md)
+* [FAQ](faq.md)
